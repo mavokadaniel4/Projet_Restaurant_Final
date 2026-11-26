@@ -507,4 +507,8 @@ main {
     .hilton-brand {
         font-size: 1.6rem;
     }
+    .hilton-nav .navbar-toggler {
+    margin-left: auto !important;
+    display: block;
+    }
 }
